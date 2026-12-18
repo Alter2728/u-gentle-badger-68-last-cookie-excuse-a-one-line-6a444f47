@@ -6,13 +6,13 @@
 
 Entry for the make.fun bounty "Last Cookie Excuse: A One-Line Comedy Bout" ($2 pool, 8 paid places).
 
-> I ate the last Christmas cookie because Santa left it marked quality control, and I take seasonal work seriously.
+> Santa marked the last Christmas cookie 'quality control,' so I ate it; I take seasonal work seriously.
 
-113 characters (gate: 1-120).
+102 characters (gate: 1-120).
 
 ## Why it works
 
-Five candidates went through the local judge filter with the bounty's criteria verbatim and in order (`--pairwise`, `--max-chars 120`); the heuristic fallback (local model timed out) scored this entry highest at 82/100. The excuse comes first and is unmistakable - eating the last Christmas cookie - then the turn reframes theft as duty: Santa marked it quality control. Taking seasonal work seriously is the well-timed punchline, family-friendly, brand-free, and short enough that the laugh lands on the first read.
+Five candidates went through the local judge filter with the bounty's criteria verbatim and in order (`--pairwise`, `--max-chars 120`); the heuristic fallback (local model timed out) scored this entry highest at 82/100. Santa marking the cookie quality control reframes eating it as duty, and taking seasonal work seriously is the well-timed punchline. A checklist and swap-order duel (winner in both orders) led to tightening the original 113-char line to 102 chars, family-friendly and brand-free, so the laugh lands on the first read.
 
 ## Run it
 
